@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.kanibar",
+      "sha256_cert_fingerprints": ["0E:FD:DC:BE:06:E0:DD:6C:27:D8:92:3F:46:B9:E5:02:BC:24:B1:D4:95:5D:FB:6D:E6:A9:C1:77:80:E2:00:79"]
+    }
+  }
+]
